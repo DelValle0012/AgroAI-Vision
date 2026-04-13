@@ -44,7 +44,7 @@ opencv-python==4.10.0.84
 packaging==24.1
 pandas==2.2.2
 pefile==2024.8.26
-pillow==10.4.0
+pillow==12.1.1
 plyer==2.1.0
 proxy_tools==0.1.0
 psutil==6.0.0
